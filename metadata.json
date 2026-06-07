@@ -1,0 +1,6 @@
+{
+  "name": "K Music",
+  "description": "Premium Android Tamil & Malayalam Music Streaming Application with a high-fidelity interface, smart caching, and personalized playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
